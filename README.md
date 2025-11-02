@@ -114,6 +114,12 @@ Earthquake prediction and analysis notebook.
 
 
 
-to start the project 
+To start the project 
 
- cd "c:\Users\Raghav\Pictures\AI-Based-Disaster-Prediction-and-Response-System-main (1)\AI-Based-Disaster-Prediction-and-Response-System-main"; python app_realistic.py
+1.  cd "c:\Users\Raghav\Pictures\AI-Based-Disaster-Prediction-and-Response-System-main (1)\AI-Based-Disaster-Prediction-and-Response-System-main" ; C:/Users/Raghav/AppData/Local/Programs/Python/Python310/python.exe train_realistic_flood.py
+
+2. cd "c:\Users\Raghav\Pictures\AI-Based-Disaster-Prediction-and-Response-System-main (1)\AI-Based-Disaster-Prediction-and-Response-System-main" ; C:/Users/Raghav/AppData/Local/Programs/Python/Python310/python.exe train_realistic_earthquake.py
+   
+3. cd "c:\Users\Raghav\Pictures\AI-Based-Disaster-Prediction-and-Response-System-main (1)\AI-Based-Disaster-Prediction-and-Response-System-main" ; C:/Users/Raghav/AppData/Local/Programs/Python/Python310/python.exe train_realistic_hurricane.py
+ 
+4. cd "c:\Users\Raghav\Pictures\AI-Based-Disaster-Prediction-and-Response-System-main (1)\AI-Based-Disaster-Prediction-and-Response-System-main"; python app_realistic.py
